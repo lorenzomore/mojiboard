@@ -13,7 +13,7 @@
 html{-webkit-text-size-adjust:100%;touch-action:manipulation}
 body{margin:0;overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;background:var(--bg);color:var(--fg);font-family:ui-monospace,Menlo,Consolas,monospace}
 header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:12px;border-bottom:1px solid var(--fg);z-index:2}
-nav{display:flex;margin-top:8px;border-left:1px solid var(--fg);border-top:1px solid var(--fg)}
+nav{display:flex;margin-bottom:8px;border-left:1px solid var(--fg);border-top:1px solid var(--fg)}
 button.tab{flex:1;aspect-ratio:auto;padding:10px 4px;font:inherit;font-size:13px;line-height:1.2;color:var(--fg)}
 button.tab.on{background:var(--fg);color:var(--bg)}
 @media (hover:hover){button.tab.on:hover{background:var(--fg)}}
@@ -39,7 +39,7 @@ button:active{background:#ddd}
 </style>
 </head>
 <body>
-<header><input id="q" type="search" placeholder="search emoji…" autocomplete="off"><nav><button class="tab on" data-s="emoji">emoji</button><button class="tab" data-s="uni">unicode</button><button class="tab" data-s="decor">cyber art generator</button></nav></header>
+<header><nav><button class="tab on" data-s="emoji">emoji</button><button class="tab" data-s="uni">unicode</button><button class="tab" data-s="decor">cyber art generator</button></nav><input id="q" type="search" placeholder="search emoji…" autocomplete="off"></header>
 <div id="grid"></div>
 <div id="empty" hidden>nothing found</div>
 <section id="gen" hidden>
@@ -105,3 +105,4 @@ update();
 </script>
 </body>
 </html>
+
